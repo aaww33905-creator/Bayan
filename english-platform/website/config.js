@@ -1,5 +1,0 @@
-// ضع هنا بيانات مشروعك في Supabase (Project Settings > API)
-window.APP_CONFIG = {
-  SUPABASE_URL: "https://YOUR-PROJECT-ID.supabase.co",
-  SUPABASE_ANON_KEY: "YOUR-ANON-OR-PUBLISHABLE-KEY"
-};
